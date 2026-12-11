@@ -1,0 +1,5 @@
+! XTB2
+%DOCKER GUEST "fluoxetine.xyz" END
+* xyz 2 1
+Mg   0.0   0.0   0.0
+*
