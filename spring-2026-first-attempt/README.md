@@ -4,9 +4,10 @@ My first version of the computational side (May–June 2026). Kept for the recor
 
 ## Files
 
-- `spring-2026-draft.md`: our spring paper draft, copied as written
-- `rdkit_analysis_colab.py`: the Colab code (SMILES → 3D, TPSA/LogP, plots, tables)
+- `spring-2026-paper-draft/`: our spring paper draft and its figures, copied as written
+- `orca/rdkit_analysis_colab.py`: the Colab code (SMILES → 3D, TPSA/LogP, plots, tables)
 - `orca/singlepoint_template.inp`: the ORCA input template
+- `orca/*_mg_singlepoint.inp` / `.out`: the actual single-point runs for all 6 molecules (fluoxetine, duloxetine, clomipramine, diphenhydramine, phenylephrine, chlorpheniramine)
 
 ## Corrections (found in fall 2026)
 
