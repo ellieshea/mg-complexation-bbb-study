@@ -1,0 +1,4 @@
+! B3LYP D3BJ def2-SVP CPCM(WATER) Opt NumFreq TightSCF
+%geom MaxIter 300 end
+
+* xyzfile 2 1 duloxetine_N1_waters_displaced.xyz
