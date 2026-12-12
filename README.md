@@ -47,4 +47,4 @@ All fall calculations: ORCA 6.1.1, B3LYP-D3BJ/def2-SVP, CPCM(water), TightSCF. T
 - The first ORCA runs were single points, not geometry optimizations. AutoDock Vina docking was tried and abandoned (the header comment still mentions it).
 
 ## AI Note
-AI was used for the organization of these files in GitHub and the making of ReadMe outlines. Everything was review prior to commiting.
+Generative AI was used for the organization of these files in GitHub and the making of ReadMe outlines. Everything was reviewed prior to committing.
