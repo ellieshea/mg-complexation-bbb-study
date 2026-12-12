@@ -45,3 +45,6 @@ All fall calculations: ORCA 6.1.1, B3LYP-D3BJ/def2-SVP, CPCM(water), TightSCF. T
 - The ORCA → RDKit loader skips any atom not in `ORGANIC_ELEMENTS`, so Mg was dropped from every complex. That is why ΔTPSA came out as 0.00 for most molecules in the spring results. Fixed in the fall RDKit analysis.
 - `rdkit_analysis_colab.py` is the Colab export exactly as it was. `load_orca_minimal` and `remove_stray_hydrogens` are called but not defined in this export, so the file doesn't run top to bottom as-is.
 - The first ORCA runs were single points, not geometry optimizations. AutoDock Vina docking was tried and abandoned (the header comment still mentions it).
+
+## AI Note
+AI was used for the organization of these files in GitHub and the making of ReadMe outlines. Everything was review prior to commiting.
